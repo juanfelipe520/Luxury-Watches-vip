@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Presupuesto - Luxury Watches</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">Luxury Watches</div>
+            <ul>
+                <li><a href="../index.html">Inicio</a></li>
+                <li><a href="galeria.html">Galería</a></li>
+                <li><a class="activo" href="presupuesto.html">Presupuesto</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="formulario-container">
+            <h1>Calcule e Inicie su Solicitud de Presupuesto</h1>
+            
+            <div id="contenedor-errores" class="error-box" style="display: none;"></div>
+
+            <form id="formulario" novalidate>
+                <fieldset>
+                    <legend>Datos Personales de Contacto</legend>
+                    <input type="text" id="nombre" placeholder="Nombre (Ej: Carlos, máx. 15 letras)" required>
+                    <input type="text" id="apellidos" placeholder="Apellidos (Ej: Mendoza Pérez, máx. 40 letras)" required>
+                    <input type="text" id="telefono" placeholder="Teléfono Móvil o Fijo (Exactamente 9 números)" required>
+                    <input type="email" id="email" placeholder="Correo Electrónico (Ej: cliente@luxury.com)" required>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Configuración de la Pieza</legend>
+                    <select id="producto">
+                        <option value="500">Classic Gold - 500.00 €</option>
+                        <option value="700">Silver Edition - 700.00 €</option>
+                        <option value="1200">Grand Tourbillon - 1,200.00 €</option>
+                    </select>
+                    <input type="number" id="plazo" value="30" placeholder="Plazo de entrega (Días)">
+                    <label class="checkbox-label"><input type="checkbox" class="extra" value="50"> Añadir grabado láser personalizado (+50€)</label>
+                    <label class="checkbox-label"><input type="checkbox" class="extra" value="100"> Añadir estuche expositor de madera fina (+100€)</label>
+                    <input type="text" id="total" readonly class="campo-total">
+                </fieldset>
+
+                <label class="checkbox-label">
+                    <input type="checkbox" id="condiciones"> Acepto los acuerdos de confidencialidad y procesamiento de datos.
+                </label>
+                
+                <button type="submit">Enviar Formulario</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-contenido">
+            <p>Luxury Watches © 2026. Todos los derechos reservados.</p>
+            <div class="redes-sociales">
+                <a href="https://instagram.com" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://facebook.com" target="_blank" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+                <a href="https://twitter.com" target="_blank" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/presupuesto.js"></script>
+</body>
+</html>
